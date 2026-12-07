@@ -6,9 +6,9 @@ A free weekly cash forecast you can use today.
 
 ## Get it
 
-- Free / pay what you want: [13-Week Cash Flow Forecast (Lite)](https://tuhaku.gumroad.com/l/13-week-cash-flow-free)
-- Full version: [13-Week Cash Flow Forecast Template](https://tuhaku.gumroad.com/l/13-week-cash-flow)
-- All four templates: [Finance Toolkit](https://tuhaku.gumroad.com/l/finance-toolkit) ($49)
+- Free / pay what you want: [13-Week Cash Flow Forecast (Lite)](https://gumroad.com/l/13-week-cash-flow-free)
+- Full version: [13-Week Cash Flow Forecast Template](https://gumroad.com/l/13-week-cash-flow)
+- All four templates: [Finance Toolkit](https://gumroad.com/l/finance-toolkit) ($49)
 
 ## Download
 
@@ -42,12 +42,12 @@ Type your opening bank balance, the cash you expect in and out each week, and th
 
 ![Full version preview (sample data, fictional)](images/full-version.png)
 
-Get it on Gumroad: **https://tuhaku.gumroad.com** (instant download).
+Get it on Gumroad: **https://gumroad.com/l/finance-toolkit** (instant download).
 
 ## FAQ
 
 **What does the full version add?**  
-Receivables and payables lists that fill the forecast automatically, actuals and variance, a dashboard with charts, 16 categories, and a blank copy. It is $19 at the Gumroad store (https://tuhaku.gumroad.com).
+Receivables and payables lists that fill the forecast automatically, actuals and variance, a dashboard with charts, 16 categories, and a blank copy. It is $19 at the Gumroad store (https://gumroad.com/l/finance-toolkit).
 
 **Google Sheets?**  
 Yes, upload to Drive and open with Google Sheets.
@@ -57,7 +57,7 @@ For planning only, not tax, legal or investment advice.
 
 ## License
 
-Free under [CC BY 4.0](LICENSE). Credit with a link to https://tuhaku.gumroad.com.
+Free under [CC BY 4.0](LICENSE). Credit with a link to https://gumroad.com/l/finance-toolkit.
 
 ---
 
