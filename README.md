@@ -4,6 +4,12 @@ A free weekly cash forecast you can use today.
 
 ![Preview of the free template (sample data, fictional)](images/preview.png)
 
+## Get it
+
+- Free / pay what you want: [13-Week Cash Flow Forecast (Lite)](https://tuhaku.gumroad.com/l/13-week-cash-flow-free)
+- Full version: [13-Week Cash Flow Forecast Template](https://tuhaku.gumroad.com/l/13-week-cash-flow)
+- All four templates: [Finance Toolkit](https://tuhaku.gumroad.com/l/finance-toolkit) ($49)
+
 ## Download
 
 - **[Download 13-Week-Cash-Flow-Forecast-LITE.xlsx](13-Week-Cash-Flow-Forecast-LITE.xlsx)** (click the file, then the download button), or clone this repo.
